@@ -1,6 +1,6 @@
 Welcome to the Half-Life Wiki!
 
-== Appendix ==
+# Appendix
 
 * [[Additional fixes and features]]
 
